@@ -1,0 +1,5 @@
+# Robots.txt for Decor7 Pune
+User-agent: *
+Allow: /
+
+Sitemap: https://decor7-pune.github.io/sitemap.xml

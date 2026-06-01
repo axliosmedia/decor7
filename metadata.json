@@ -1,0 +1,6 @@
+{
+  "name": "Decor7 - Style Your Space",
+  "description": "Premium curtains, furnishings, wallpaper, upholstery, flooring and complete home decor solutions in Pune.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
